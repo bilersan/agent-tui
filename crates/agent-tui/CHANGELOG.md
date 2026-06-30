@@ -7,6 +7,49 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1](https://github.com/ConductorOne/agent-tui/compare/0.2.0...0.2.1) - 2026-06-30
+
+### Added
+
+- DOM-lite addressing model (selectors + refs + routed writes) ([#5](https://github.com/ConductorOne/agent-tui/pull/5))
+- *(adapter)* Claude-code emits @ai-cli hierarchical durable refs ([#6](https://github.com/ConductorOne/agent-tui/pull/6))
+- *(ux)* Selector errors include caret + available refs
+- *(snapshot)* Ship-nice PNG renders — palette, chrome frame, attrs, restyled annotate
+- *(cli)* Add shell completions and man-page generation
+
+### Documentation
+
+- *(ai-cli)* Narrow live adapter proof boundary ([#111](https://github.com/ConductorOne/agent-tui/pull/111))
+
+### Fixed
+
+- *(release)* Configure git-cliff changelog generation (dedup + skip merge/release noise)
+- *(release)* Correct off-by-one version attribution + doubled Unreleased in CHANGELOG
+
+### Other
+
+- Initial scaffolding: workspace, RFC, daemon + CLI skeleton
+- Real engine, PTY, registry, spawn/die/list/snapshot
+- P0 closure: wire doctor --quick to the daemon
+- Wait subsystem, cells/hybrid snapshots, state classifier, recorder
+- Pay down deferred work: focus, markers, checkpoints, first-bytes, OSC 133
+- P3 core: typed Action governance + nonced delimiters + audit firehose
+- Swap tokio UnixListener/UnixStream for interprocess on all platforms
+- Server mode wired — agent-tui drives panes from Claude Desktop
+- Layered child-process cleanup architecture (Layers 1/3/4)
+- Subprocess-as-data model + adapter manifests + skills system
+- Add in-place daemon upgrade (Option-A re-exec) — U1 ([#86](https://github.com/ConductorOne/agent-tui/pull/86))
+- *(launch)* Prepare public release readiness ([#105](https://github.com/ConductorOne/agent-tui/pull/105))
+- Add manifest v2 agent control refs
+- Harden daemon trust boundaries
+- Harden spawn allowlist path matching
+- Sync 0.2.0 release notes
+
+### Testing
+
+- *(ai-cli)* Cover AI SDK harness CLI names ([#109](https://github.com/ConductorOne/agent-tui/pull/109))
+
+
 ## [0.2.0](https://github.com/ConductorOne/agent-tui/compare/v0.1.12...v0.2.0) - 2026-06-30
 
 ### Added
